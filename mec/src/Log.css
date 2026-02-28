@@ -1,0 +1,13 @@
+button {
+  background-color: blue;   /* Blue background */
+  color: rgb(255, 255, 255);             /* White text */
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: darkblue;   /* Darker blue on hover */
+}

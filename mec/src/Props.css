@@ -1,0 +1,16 @@
+.dark{
+    background-color: black;
+    width:50%;
+    height:40vh;
+}
+.light{
+    background-color: aliceblue ;
+    width:50%;
+    height:40vh;
+}
+.main{
+    background-color: brown;
+}
+.main1{
+    background-color: aqua;
+}
